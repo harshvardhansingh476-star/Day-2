@@ -1,0 +1,85 @@
+Q5: Find sum of digits of a number
+#include <stdio.h>
+
+int main() {
+    int num, digit, sum = 0;
+    
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    
+    while (num > 0) {
+        digit = num % 10;
+        sum += digit;
+        num /= 10;
+    }
+    
+    printf("Sum of digits: %d\n", sum);
+    return 0;
+}
+
+Q6: Reverse a number
+#include <stdio.h>
+
+int main() {
+    int num, digit, reverse = 0;
+    
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    
+    while (num > 0) {
+        digit = num % 10;
+        reverse = (reverse * 10) + digit;
+        num /= 10;
+    }
+    
+    printf("Reversed number: %d\n", reverse);
+    return 0;
+}
+
+Q7: Find product of digits
+#include <stdio.h>
+
+int main() {
+    int num, digit, product = 1;
+    
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    
+    if (num == 0) {
+        product = 0;
+    } else {
+        while (num > 0) {
+            digit = num % 10;
+            product *= digit;
+            num /= 10;
+        }
+    }
+    
+    printf("Product of digits: %d\n", product);
+    return 0;
+}
+
+Q8: Check whether a number is palindrome
+#include <stdio.h>
+
+int main() {
+    int num, temp, digit, reverse = 0;
+    
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    
+    temp = num;
+    while (temp > 0) {
+        digit = temp % 10;
+        reverse = (reverse * 10) + digit;
+        temp /= 10;
+    }
+    
+    if (num == reverse) {
+        printf("%d is a palindrome.\n", num);
+    } else {
+        printf("%d is not a palindrome.\n", num);
+    }
+    
+    return 0;
+}
